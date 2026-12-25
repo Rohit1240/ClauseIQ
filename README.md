@@ -1,4 +1,4 @@
-# ClauseIQ — Intelligent Contract Analysis
+## ClauseIQ — Intelligent Contract Analysis
 
 ClauseIQ finds and extracts legal clauses in commercial contracts. Upload a PDF or TXT
 contract and four NLP models — **all trained from scratch on the Contract Understanding
